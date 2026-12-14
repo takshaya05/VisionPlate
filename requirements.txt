@@ -7,3 +7,4 @@ pillow
 torch
 torchvision
 pytesseract
+pyarrow==17.0.0
